@@ -1,8 +1,16 @@
 {
   "equity": 89.80970980930026,
   "pos": null,
-  "pending": null,
-  "last_bar": 1796115600,
+  "pending": {
+    "dir": 1,
+    "px": 1709.5,
+    "sl": 1697.4102,
+    "tp": 1721.5898,
+    "bar_ts": 1796119200,
+    "day": "20788",
+    "kind": "EQH"
+  },
+  "last_bar": 1796119200,
   "trades": 17,
   "day_counts": {
     "20787": 1
@@ -10,8 +18,8 @@
   "held": [
     "20787|CDL|1641.75"
   ],
-  "last_price": 1707.595,
-  "last_run": "2026-12-01 10:38 UTC",
+  "last_price": 1715.889,
+  "last_run": "2026-12-01 11:05 UTC",
   "mode": "PAPER",
   "last_heartbeat": "2026-12-01"
 }
