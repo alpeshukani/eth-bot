@@ -10,7 +10,7 @@
     "day": "20790",
     "kind": "CDL"
   },
-  "last_bar": 1796292000,
+  "last_bar": 1796295600,
   "trades": 20,
   "day_counts": {
     "20789": 1
@@ -18,8 +18,8 @@
   "held": [
     "20789|ASIA_H|1680.65"
   ],
-  "last_price": 1523.359,
-  "last_run": "2026-12-03 11:15 UTC",
+  "last_price": 1518.115,
+  "last_run": "2026-12-03 12:05 UTC",
   "mode": "PAPER",
   "last_heartbeat": "2026-12-03"
 }
