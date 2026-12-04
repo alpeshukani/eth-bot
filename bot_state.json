@@ -2,12 +2,12 @@
   "equity": 91.05358469090028,
   "pos": null,
   "pending": null,
-  "last_bar": 1796414400,
+  "last_bar": 1796418000,
   "trades": 20,
   "day_counts": {},
   "held": [],
-  "last_price": 1531.648,
-  "last_run": "2026-12-04 21:05 UTC",
+  "last_price": 1509.909,
+  "last_run": "2026-12-04 22:05 UTC",
   "mode": "PAPER",
   "last_heartbeat": "2026-12-04"
 }
