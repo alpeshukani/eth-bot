@@ -14,7 +14,7 @@
     "day": "20792"
   },
   "pending": null,
-  "last_bar": 1796482800,
+  "last_bar": 1796486400,
   "trades": 20,
   "day_counts": {
     "20792": 1
@@ -22,8 +22,8 @@
   "held": [
     "20792|PDL|1323.15"
   ],
-  "last_price": 1282.183,
-  "last_run": "2026-12-05 16:05 UTC",
+  "last_price": 1312.66,
+  "last_run": "2026-12-05 17:00 UTC",
   "mode": "PAPER",
   "last_heartbeat": "2026-12-05"
 }
