@@ -10,7 +10,7 @@
     "day": "20794",
     "kind": "PDH"
   },
-  "last_bar": 1796648400,
+  "last_bar": 1796652000,
   "trades": 23,
   "day_counts": {
     "20793": 2
@@ -19,8 +19,8 @@
     "20793|CDH|1406.35",
     "20793|ASIA_H|1406.35"
   ],
-  "last_price": 1451.349,
-  "last_run": "2026-12-07 14:59 UTC",
+  "last_price": 1460.553,
+  "last_run": "2026-12-07 15:05 UTC",
   "mode": "PAPER",
   "last_heartbeat": "2026-12-07"
 }
