@@ -2,7 +2,7 @@
   "equity": 71.04478731490036,
   "pos": null,
   "pending": null,
-  "last_bar": 1797040800,
+  "last_bar": 1797044400,
   "trades": 30,
   "day_counts": {
     "20798": 2
@@ -11,8 +11,8 @@
     "20798|PDL|1436.35",
     "20798|CDL|1428.25"
   ],
-  "last_price": 1454.805,
-  "last_run": "2026-12-12 03:05 UTC",
+  "last_price": 1457.914,
+  "last_run": "2026-12-12 04:05 UTC",
   "mode": "PAPER",
   "last_heartbeat": "2026-12-12"
 }
