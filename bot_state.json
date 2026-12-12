@@ -2,7 +2,7 @@
   "equity": 69.38497820390039,
   "pos": null,
   "pending": null,
-  "last_bar": 1797109200,
+  "last_bar": 1797112800,
   "trades": 32,
   "day_counts": {
     "20798": 2,
@@ -14,8 +14,8 @@
     "20799|CDH|1464.3",
     "20799|CDH|1465.9"
   ],
-  "last_price": 1467.142,
-  "last_run": "2026-12-12 22:05 UTC",
+  "last_price": 1463.33,
+  "last_run": "2026-12-12 23:05 UTC",
   "mode": "PAPER",
   "last_heartbeat": "2026-12-12"
 }
