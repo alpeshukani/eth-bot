@@ -1,26 +1,32 @@
 {
   "equity": 69.38497820390039,
-  "pos": null,
-  "pending": {
-    "dir": 1,
-    "px": 1490.8,
+  "pos": {
+    "side": "LONG",
+    "entry_px": 1490.8,
+    "qty": 11.0,
     "sl": 1479.6981,
     "tp": 1501.9019,
-    "bar_ts": 1797145200,
-    "day": "20800",
-    "kind": "EQH"
+    "entry_fee": 0.0327976,
+    "entry_ts": 1797148800,
+    "entry_bar_ts": 1797148800,
+    "lvl": 1490.8,
+    "kind": "EQH",
+    "day": "20800"
   },
-  "last_bar": 1797145200,
+  "pending": null,
+  "last_bar": 1797148800,
   "trades": 32,
   "day_counts": {
-    "20799": 2
+    "20799": 2,
+    "20800": 1
   },
   "held": [
     "20799|CDH|1464.3",
-    "20799|CDH|1465.9"
+    "20799|CDH|1465.9",
+    "20800|EQH|1490.8"
   ],
-  "last_price": 1491.243,
-  "last_run": "2026-12-13 08:05 UTC",
+  "last_price": 1485.442,
+  "last_run": "2026-12-13 09:05 UTC",
   "mode": "PAPER",
   "last_heartbeat": "2026-12-13"
 }
