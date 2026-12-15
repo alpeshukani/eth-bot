@@ -1,21 +1,17 @@
 {
-  "equity": 69.11174370500044,
+  "equity": 70.32959260100046,
   "pos": null,
-  "pending": {
-    "dir": -1,
-    "px": 1393.5,
-    "sl": 1404.304,
-    "tp": 1382.696,
-    "bar_ts": 1797343200,
-    "day": "20802",
-    "kind": "ASIA_H"
+  "pending": null,
+  "last_bar": 1797350400,
+  "trades": 35,
+  "day_counts": {
+    "20802": 1
   },
-  "last_bar": 1797346800,
-  "trades": 34,
-  "day_counts": {},
-  "held": [],
-  "last_price": 1381.518,
-  "last_run": "2026-12-15 16:38 UTC",
+  "held": [
+    "20802|ASIA_H|1393.5"
+  ],
+  "last_price": 1384.324,
+  "last_run": "2026-12-15 17:05 UTC",
   "mode": "PAPER",
   "last_heartbeat": "2026-12-15"
 }
