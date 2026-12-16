@@ -10,7 +10,7 @@
     "day": "20803",
     "kind": "ASIA_L"
   },
-  "last_bar": 1797429600,
+  "last_bar": 1797433200,
   "trades": 36,
   "day_counts": {
     "20802": 1,
@@ -20,8 +20,8 @@
     "20802|ASIA_H|1393.5",
     "20803|CDL|1375.5"
   ],
-  "last_price": 1335.034,
-  "last_run": "2026-12-16 15:05 UTC",
+  "last_price": 1315.302,
+  "last_run": "2026-12-16 16:05 UTC",
   "mode": "PAPER",
   "last_heartbeat": "2026-12-16"
 }
