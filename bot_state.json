@@ -1,21 +1,29 @@
 {
   "equity": 77.7848402774005,
-  "pos": null,
-  "pending": {
-    "dir": 1,
-    "px": 1492.2,
+  "pos": {
+    "side": "LONG",
+    "entry_px": 1492.2,
+    "qty": 13.0,
     "sl": 1484.1878,
     "tp": 1500.2122,
-    "bar_ts": 1797843600,
-    "day": "20808",
-    "kind": "ASIA_L"
+    "entry_fee": 0.038797200000000004,
+    "entry_ts": 1797847200,
+    "entry_bar_ts": 1797847200,
+    "lvl": 1492.2,
+    "kind": "ASIA_L",
+    "day": "20808"
   },
-  "last_bar": 1797843600,
+  "pending": null,
+  "last_bar": 1797847200,
   "trades": 39,
-  "day_counts": {},
-  "held": [],
-  "last_price": 1496.355,
-  "last_run": "2026-12-21 10:05 UTC",
+  "day_counts": {
+    "20808": 1
+  },
+  "held": [
+    "20808|ASIA_L|1492.2"
+  ],
+  "last_price": 1487.668,
+  "last_run": "2026-12-21 11:05 UTC",
   "mode": "PAPER",
   "last_heartbeat": "2026-12-21"
 }
