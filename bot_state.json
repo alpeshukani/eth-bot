@@ -10,12 +10,12 @@
     "day": "20812",
     "kind": "CDH"
   },
-  "last_bar": 1798189200,
+  "last_bar": 1798192800,
   "trades": 41,
   "day_counts": {},
   "held": [],
-  "last_price": 1594.382,
-  "last_run": "2026-12-25 10:10 UTC",
+  "last_price": 1607.959,
+  "last_run": "2026-12-25 11:05 UTC",
   "mode": "PAPER",
   "last_heartbeat": "2026-12-25"
 }
