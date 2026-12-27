@@ -3,19 +3,19 @@
   "pos": null,
   "pending": {
     "dir": 1,
-    "px": 1584.05,
-    "sl": 1578.8444,
-    "tp": 1589.2556,
-    "bar_ts": 1798354800,
+    "px": 1593.6,
+    "sl": 1585.6626,
+    "tp": 1601.5374,
+    "bar_ts": 1798369200,
     "day": "20814",
-    "kind": "CDH"
+    "kind": "ASIA_H"
   },
-  "last_bar": 1798365600,
+  "last_bar": 1798369200,
   "trades": 41,
   "day_counts": {},
   "held": [],
-  "last_price": 1595.694,
-  "last_run": "2026-12-27 11:05 UTC",
+  "last_price": 1596.6,
+  "last_run": "2026-12-27 12:05 UTC",
   "mode": "PAPER",
   "last_heartbeat": "2026-12-27"
 }
