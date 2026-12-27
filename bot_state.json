@@ -2,7 +2,7 @@
   "equity": 75.36870322800054,
   "pos": null,
   "pending": null,
-  "last_bar": 1798401600,
+  "last_bar": 1798405200,
   "trades": 43,
   "day_counts": {
     "20814": 2
@@ -11,8 +11,8 @@
     "20814|ASIA_H|1593.6",
     "20814|PDH|1593.4"
   ],
-  "last_price": 1588.998,
-  "last_run": "2026-12-27 21:06 UTC",
+  "last_price": 1586.588,
+  "last_run": "2026-12-27 22:05 UTC",
   "mode": "PAPER",
   "last_heartbeat": "2026-12-27"
 }
