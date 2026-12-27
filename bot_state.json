@@ -14,7 +14,7 @@
     "day": "20814"
   },
   "pending": null,
-  "last_bar": 1798383600,
+  "last_bar": 1798387200,
   "trades": 42,
   "day_counts": {
     "20814": 2
@@ -23,8 +23,8 @@
     "20814|ASIA_H|1593.6",
     "20814|PDH|1593.4"
   ],
-  "last_price": 1600.734,
-  "last_run": "2026-12-27 16:05 UTC",
+  "last_price": 1595.491,
+  "last_run": "2026-12-27 17:06 UTC",
   "mode": "PAPER",
   "last_heartbeat": "2026-12-27"
 }
