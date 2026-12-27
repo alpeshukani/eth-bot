@@ -1,21 +1,9 @@
 {
-  "equity": 74.09348494740054,
-  "pos": {
-    "side": "LONG",
-    "entry_px": 1593.4,
-    "qty": 11.0,
-    "sl": 1581.0673,
-    "tp": 1605.7327,
-    "entry_fee": 0.035054800000000004,
-    "entry_ts": 1798383600,
-    "entry_bar_ts": 1798383600,
-    "lvl": 1593.4,
-    "kind": "PDH",
-    "day": "20814"
-  },
+  "equity": 75.36870322800054,
+  "pos": null,
   "pending": null,
-  "last_bar": 1798387200,
-  "trades": 42,
+  "last_bar": 1798390800,
+  "trades": 43,
   "day_counts": {
     "20814": 2
   },
@@ -23,8 +11,8 @@
     "20814|ASIA_H|1593.6",
     "20814|PDH|1593.4"
   ],
-  "last_price": 1595.491,
-  "last_run": "2026-12-27 17:06 UTC",
+  "last_price": 1607.12,
+  "last_run": "2026-12-27 18:05 UTC",
   "mode": "PAPER",
   "last_heartbeat": "2026-12-27"
 }
