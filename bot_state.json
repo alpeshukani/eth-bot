@@ -1,16 +1,8 @@
 {
   "equity": 75.36870322800054,
   "pos": null,
-  "pending": {
-    "dir": -1,
-    "px": 1542.05,
-    "sl": 1555.3213,
-    "tp": 1528.7787,
-    "bar_ts": 1798441200,
-    "day": "20815",
-    "kind": "CDL"
-  },
-  "last_bar": 1798452000,
+  "pending": null,
+  "last_bar": 1798455600,
   "trades": 43,
   "day_counts": {
     "20814": 2
@@ -19,8 +11,8 @@
     "20814|ASIA_H|1593.6",
     "20814|PDH|1593.4"
   ],
-  "last_price": 1536.37,
-  "last_run": "2026-12-28 11:06 UTC",
+  "last_price": 1529.23,
+  "last_run": "2026-12-28 12:05 UTC",
   "mode": "PAPER",
   "last_heartbeat": "2026-12-28"
 }
