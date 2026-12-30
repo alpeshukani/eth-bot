@@ -1,21 +1,9 @@
 {
-  "equity": 71.24622519300056,
-  "pos": {
-    "side": "LONG",
-    "entry_px": 1572.0,
-    "qty": 11.0,
-    "sl": 1560.9567,
-    "tp": 1583.0433,
-    "entry_fee": 0.034584000000000004,
-    "entry_ts": 1798617600,
-    "entry_bar_ts": 1798617600,
-    "lvl": 1572.0,
-    "kind": "EQL",
-    "day": "20817"
-  },
+  "equity": 72.38057944040057,
+  "pos": null,
   "pending": null,
-  "last_bar": 1798617600,
-  "trades": 45,
+  "last_bar": 1798621200,
+  "trades": 46,
   "day_counts": {
     "20816": 2,
     "20817": 1
@@ -25,8 +13,8 @@
     "20816|CDL|1533.45",
     "20817|EQL|1572.0"
   ],
-  "last_price": 1576.721,
-  "last_run": "2026-12-30 09:05 UTC",
+  "last_price": 1573.858,
+  "last_run": "2026-12-30 10:05 UTC",
   "mode": "PAPER",
   "last_heartbeat": "2026-12-30"
 }
