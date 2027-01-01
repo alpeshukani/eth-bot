@@ -2,17 +2,12 @@
   "equity": 71.08829211990057,
   "pos": null,
   "pending": null,
-  "last_bar": 1798758000,
+  "last_bar": 1798761600,
   "trades": 47,
-  "day_counts": {
-    "20817": 2
-  },
-  "held": [
-    "20817|EQL|1572.0",
-    "20817|ASIA_H|1580.7"
-  ],
-  "last_price": 1600.729,
-  "last_run": "2027-01-01 00:05 UTC",
+  "day_counts": {},
+  "held": [],
+  "last_price": 1593.983,
+  "last_run": "2027-01-01 01:05 UTC",
   "mode": "PAPER",
   "last_heartbeat": "2027-01-01"
 }
